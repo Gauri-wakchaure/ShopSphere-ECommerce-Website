@@ -18,3 +18,53 @@ body {
     padding: 20px 40px;
     background-color: white;
  }
+
+ .logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #2874f0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ }
+
+ nav {
+    display: flex;
+    gap: 16px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ }
+
+ nav a {
+    text-decoration: none;
+    color: #333;
+    font-size:  16px;
+ }
+
+ nav a:hover {
+    color: #2874f0;
+ }
+
+ .search-box input {
+    padding: 10px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+ }
+
+ .search-box button {
+    padding: 10px 15px;
+    background-color: #2874f0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+ }
+
+ .user-actions {
+    display: flex;
+    gap: 15px;
+ }
+
+ .user-actions a {
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+ }
