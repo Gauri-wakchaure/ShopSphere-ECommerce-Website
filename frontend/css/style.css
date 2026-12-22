@@ -5,13 +5,26 @@
     box-sizing: border-box;
 }
 
+html {
+   width: 100%;
+   min-height: 100%;
+}
+
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f8f8f8;
+   font-family: Arial, Helvetica, sans-serif;
+   background-color: #f8f8f8;
+  
+   background-image: url("../images/category-bg.png");   background-size: cover;
+   background-position: center;
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
 }
 
 /* Header styling */
  header{
+    width: 100%;
+    min-height: 65px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -72,8 +85,13 @@ body {
  /* Hero Section */
 
  .hero {
-   background-color: #eaf2ff;
-   padding: 100px 50px;
+   width: 100%;
+   min-height: 350px;
+   background-color: transparent;
+   padding: 80px 30px;
+   display: flex;
+   justify-content: center;
+   text-align: center;
    text-align: center;
  }
 
@@ -81,12 +99,14 @@ body {
    font-size: 42px;
    color: #222;
    margin-bottom: 20px;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
  }
 
  .hero-content p {
    font-size: 18px;
    color: #555;
    margin-bottom: 25px;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
  }
 
  .hero-content button {
@@ -97,25 +117,28 @@ body {
    border-radius: 5px;
    font-size: 16px;
    cursor: pointer;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
  }
 
 /* Categories Section */
 
 .categories {
-   padding: 60px 40px;
+   padding: 55px 30px;
    text-align: center;
-   background-color: white;
+   background: transparent;
 }
 
 .categories h2 {
    font-size: 30px;
    margin-bottom: 10px;
    color: #222;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 .category-description {
    color: #666;
    margin-bottom: 35px;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 .category-container {
@@ -134,7 +157,7 @@ body {
    transition: 0.3s;
 }
 
-.category icon {
+.category-icon {
    font-size: 40px;
    margin-bottom: 15px;
 }
@@ -142,6 +165,7 @@ body {
 .category-card h3 {
    font-size: 17px;
    color: #333;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 .category-card:hover {
