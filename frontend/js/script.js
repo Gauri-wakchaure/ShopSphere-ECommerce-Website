@@ -2,7 +2,7 @@
 let cartCount = document.getElementById("cart-count");
 
 // Select all Add to cart buttons
-let cartButtons = document.querySelectorAll("..add-to-cart");
+let cartButtons = document.querySelectorAll(".add-to-cart");
 
 // Initial cart count
 let count = 0;
@@ -11,7 +11,7 @@ let count = 0;
 cartButtons.forEach(function(button) {
 
     button.addEventListener("click", function() {
-        
+
         count++;
 
         cartCount.textContent = count;
