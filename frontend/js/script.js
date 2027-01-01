@@ -19,3 +19,27 @@ cartButtons.forEach(function(button) {
         alert("Product added to cart!");
     });
 });
+
+// Select favourite count 
+let favouriteCount = document.getElementById("favourite-count");
+
+// Select all favourite buttons
+let favouriteButtons = document.querySelectorAll(".add-to-favourites");
+
+// Initial Count
+let favouriteTotal = 0;
+
+// Add click event
+favouriteButtons.forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        favouriteTotal++;
+
+        favouriteCount.textContent = favouriteTotal;
+
+        button.textContent = "♥ Added to Favourites";
+
+        button.disabled = true;
+    });
+});
