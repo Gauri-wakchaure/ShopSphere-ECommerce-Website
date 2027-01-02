@@ -40,6 +40,6 @@ favouriteButtons.forEach(function(button) {
 
         button.textContent = "♥ Added to Favourites";
 
-        
+        button.disabled = true;
     });
 });
